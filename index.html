@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script>/* mold spelling: update saved choices */(function(){try{var o='Mo'+'uld',m=["Mold", "Mold after the storm"].map(function(x){return [x.replace('Mold',o),x]});for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i),v=localStorage.getItem(k),n=v;if(!v||v.indexOf(o)<0)continue;for(var j=0;j<m.length;j++){n=n.split(JSON.stringify(m[j][0])).join(JSON.stringify(m[j][1]));}if(n!==v)localStorage.setItem(k,n);}}catch(e){}})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>When the Wind Drops - Post-Storm Damage, Insurance Photo &amp; Drying Record | Beneath the Surface | The Snag Tag</title>
@@ -385,7 +385,7 @@ body{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-
   <div class="sheet">
     <div class="sheet-h"><h2>Drying Tracker</h2><span class="ref" id="drCount"></span></div>
     <div class="sheet-b">
-      <p class="lede">US EPA: dry water-damaged areas and items within 24-48 hours to prevent mould growth. Record when each area got wet and when it was dry. London Fire Brigade: drying out a flooded home can take weeks or months, and specialist flood recovery services are available.</p>
+      <p class="lede">US EPA: dry water-damaged areas and items within 24-48 hours to prevent mold growth. Record when each area got wet and when it was dry. London Fire Brigade: drying out a flooded home can take weeks or months, and specialist flood recovery services are available.</p>
       <div class="grid g4">
         <label class="f"><span>Area or item</span><input type="text" id="drItem" placeholder="e.g. Bedroom carpet and underlay"></label>
         <label class="f"><span>Got wet on</span><input type="date" id="drWet"></label>
@@ -422,7 +422,7 @@ body{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-
     <div class="sheet-h"><h2>How priorities are defined</h2><span class="ref">SHEET 06 &middot; KEY</span></div>
     <div class="sheet-b legend">
       <div><span class="risk High">High</span><span>A gas smell or hissing, a fallen or low power line, sparks, a burning smell or wet electrics, a sagging ceiling or floor, cracks or shifting in walls or foundations, or a generator used indoors or near openings.</span></div>
-      <div><span class="risk Medium">Medium</span><span>Water coming in, wet materials, missing roofing, broken glass, fallen trees or branches, mould, sewage or contaminated water, or evidence and records still to collect.</span></div>
+      <div><span class="risk Medium">Medium</span><span>Water coming in, wet materials, missing roofing, broken glass, fallen trees or branches, mold, sewage or contaminated water, or evidence and records still to collect.</span></div>
       <div><span class="risk Low">Low</span><span>Recorded for completeness, with no issue found.</span></div>
       <p class="hint" style="margin:6px 0 0">Priority organises your findings. It is not a structural or insurance assessment. Priority definitions: professional practice.</p>
     </div>
@@ -447,7 +447,7 @@ body{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-
         <li><b>Generators:</b> never indoors, in a basement or garage; outside and at least 6 m (20 ft) from any window, door or vent. Connect to house wiring only through a changeover switch installed by a licensed electrician, never through a power point (back-feeding). <span class="src" style="display:inline">(CDC, Queensland Electrical Safety Office)</span></li>
         <li><b>Utilities:</b> turn off the water main if pipes are damaged; avoid sinks, showers and toilets if sewage lines may be damaged; disconnect and check appliances before use. <span class="src" style="display:inline">(Red Cross)</span></li>
         <li><b>Insurance evidence:</b> photograph or video the damage, then take reasonable steps to protect the property; keep receipts; keep damaged items until the adjuster inspects them, or photograph them first if they must go. <span class="src" style="display:inline">(Insurance Information Institute, London Fire Brigade)</span></li>
-        <li><b>Drying and mould:</b> dry water-damaged areas and items within 24-48 hours; mould areas under about 0.9 m&sup2; (10 sq ft, roughly 1 m by 1 m (3 ft by 3 ft)) can usually be cleaned yourself. Drying out can take weeks or months. <span class="src" style="display:inline">(EPA Mold &amp; Moisture, London Fire Brigade)</span></li>
+        <li><b>Drying and mold:</b> dry water-damaged areas and items within 24-48 hours; mold areas under about 0.9 m&sup2; (10 sq ft, roughly 1 m by 1 m (3 ft by 3 ft)) can usually be cleaned yourself. Drying out can take weeks or months. <span class="src" style="display:inline">(EPA Mold &amp; Moisture, London Fire Brigade)</span></li>
         <li><b>Protective gear:</b> rubber boots, gloves, protective clothing, goggles or a face mask after floodwater; soft furnishings hot-washed at 60 &deg;C (140 &deg;F) or above. <span class="src" style="display:inline">(London Fire Brigade)</span></li>
         <li><b>Units:</b> 1 m = 3.28 ft; 1 cm = 0.39 in; 0.9 m&sup2; = 10 sq ft. Metric first, imperial in brackets.</li>
       </ul>
@@ -522,7 +522,7 @@ var CHECKS=[
  {id:'kept',t:'Damaged items kept or photographed',r:'Kept until the adjuster inspects them, or photographed before removal.',m:'Items, where kept',p:'Medium',s:['III','LFB']},
  {id:'insurer',t:'Insurer contacted promptly',r:'Confirm cover and filing deadlines.',m:'Date, claim number',p:'Medium',s:['III']},
  {id:'dry',t:'Wet areas dried within 24-48 hours',r:'Drying started and tracked for every wet area.',m:'Drying Tracker entries',p:'Medium',s:['EPA1']},
- {id:'mould',t:'Mould after the storm',r:'Areas under about 0.9 m² (10 sq ft) can usually be cleaned yourself; larger areas need a professional.',m:'Room, size',p:'Medium',s:['EPA1']},
+ {id:'mold',t:'Mold after the storm',r:'Areas under about 0.9 m² (10 sq ft) can usually be cleaned yourself; larger areas need a professional.',m:'Room, size',p:'Medium',s:['EPA1']},
  {id:'ppe',t:'Protective gear for cleanup',r:'Boots, gloves, protective clothing, goggles or mask after floodwater.',m:'Yes / no',p:'Medium',s:['LFB','CDC2']},
  {id:'appl',t:'Appliances checked before use',r:'Disconnect and check; licensed electrician for water-affected hard-wired appliances.',m:'Appliance, checked by',p:'Medium',s:['RC2','QESO']},
  {id:'water',t:'Water and sewer lines',r:'Water main off if pipes are damaged; avoid toilets and sinks if sewage lines may be damaged.',m:'What, plumber called',p:'Medium',s:['RC2']},
@@ -533,13 +533,13 @@ var CHECKS=[
 ];
 
 var APPS=['Roof','Gutters / downpipes','Walls / foundations','Windows / doors / glass','Ceiling','Floor','Trees / branches','Fence / shed / carport','Power lines','Electrics / switchboard','Appliance / heating','Generator','Gas / LPG','Water / sewer pipes','Contents / furniture','Other'];
-var SIGNS=['Water coming in','Standing water / flooding','Missing or lifted roofing','Fallen tree or branch','Broken glass','Cracks or shifting','Sagging ceiling or floor','Wet materials','Mould','Gas smell or hissing','Sparks, burning smell or wet electrics','Downed or low power line','Generator indoors or near openings','Sewage or contaminated water','Debris','No issue seen'];
+var SIGNS=['Water coming in','Standing water / flooding','Missing or lifted roofing','Fallen tree or branch','Broken glass','Cracks or shifting','Sagging ceiling or floor','Wet materials','Mold','Gas smell or hissing','Sparks, burning smell or wet electrics','Downed or low power line','Generator indoors or near openings','Sewage or contaminated water','Debris','No issue seen'];
 var QUESTIONS=[
  'Has the property had storm, flood or wind damage? When, and what was repaired?',
  'Were insurance claims made? Can I see the repair invoices?',
  'Has the roof been inspected or repaired since the last major storm?',
  'Were the electrics checked by a registered electrician after any water came in?',
- 'Were wet areas dried professionally and checked for mould?',
+ 'Were wet areas dried professionally and checked for mold?',
  'Are there large trees close to the house or to power lines?',
  'Does the area flood, and what insurance cover is available for storm and flood?'
 ];
@@ -553,8 +553,8 @@ var STEPS={
  gen:{t:'Run generators outside only, at least 6 m (20 ft) from windows, doors and vents. Never connect a generator to the house through a power point; a changeover switch must be installed by a licensed electrician.',s:['CDC2','QESO']},
  photo:{t:'Photograph or video the damage first, then take reasonable steps to protect the property from further damage.',s:['III']},
  receipts:{t:'Keep receipts for temporary repairs and extra living costs, and keep damaged items until the adjuster has seen them (or photograph them before they go).',s:['III','LFB']},
- dry:{t:'Dry water-damaged areas and items within 24-48 hours to prevent mould growth.',s:['EPA1']},
- mould:{t:'Mould under about 0.9 m² (10 sq ft) can usually be cleaned yourself; get professional help for larger areas.',s:['EPA1']},
+ dry:{t:'Dry water-damaged areas and items within 24-48 hours to prevent mold growth.',s:['EPA1']},
+ mold:{t:'Mold under about 0.9 m² (10 sq ft) can usually be cleaned yourself; get professional help for larger areas.',s:['EPA1']},
  ppe:{t:'Wear rubber boots, gloves, protective clothing and goggles or a face mask when cleaning up after floodwater. Wash your hands with soap and water afterwards.',s:['LFB','CDC2']},
  roof:{t:'Stay off the roof and ladders. Treat all roofs as fragile, and view damage from the ground.',s:['HSE1','HSE2']},
  water:{t:'If pipes are damaged, turn off the water main. Avoid sinks, showers and toilets if sewage lines may be damaged, and call a plumber.',s:['RC2']},
@@ -572,7 +572,7 @@ function stepsFor(f){
   if(has(f.apps,'Water / sewer pipes')||has(f.signs,'Sewage or contaminated water'))k.push('water');
   if(has(f.signs,'Standing water / flooding')||has(f.signs,'Sewage or contaminated water'))k.push('ppe');
   if(has(f.signs,'Water coming in')||has(f.signs,'Wet materials')||has(f.signs,'Standing water / flooding'))k.push('dry');
-  if(has(f.signs,'Mould'))k.push('mould');
+  if(has(f.signs,'Mold'))k.push('mold');
   if(f.signs.some(function(x){return x!=='No issue seen';}))k.push('photo','receipts');
   return k.filter(function(x,i){return k.indexOf(x)===i;});
 }
@@ -777,7 +777,7 @@ function buildPrompts(f){
   if(has(f.signs,'Missing or lifted roofing')||has(f.apps,'Roof'))next.push('Check the ceilings and roof space below from inside (hatch only), and use Where the Rain Goes.');
   if(has(f.signs,'Cracks or shifting'))next.push('Measure and photograph the cracks, and use Crack Diary to see if they change.');
   if(has(f.signs,'Fallen tree or branch'))next.push('Photograph where it landed and what it hit. Leave cutting and removal to an arborist, especially near power lines.');
-  if(has(f.signs,'Mould'))next.push('Measure the area. Under about 0.9 m² (10 sq ft) can usually be cleaned yourself (EPA).');
+  if(has(f.signs,'Mold'))next.push('Measure the area. Under about 0.9 m² (10 sq ft) can usually be cleaned yourself (EPA).');
   if(has(f.apps,'Contents / furniture'))next.push('List each damaged item with a photo. Keep items for the adjuster where you can.');
   if(isHigh(f))esc_.push('Emergency services, the utility, a registered electrician or gas engineer, or a structural engineer (as relevant) should deal with this before anyone uses the area.');
   esc_.push('This record supports your insurer and trades. It does not decide whether a building is safe or what your policy covers.');
@@ -874,7 +874,7 @@ function drStatus(r){
   if(r.state==='Dry'||r.state==='Removed')return {t:r.state+(r.dry?' '+fmtD(r.dry):''),c:'Low'};
   var d=daysSince(r.wet);
   if(d==null)return {t:'Wet date not recorded',c:'Medium'};
-  if(d>=2)return {t:'Past 24-48 hours: mould risk (EPA)',c:'High'};
+  if(d>=2)return {t:'Past 24-48 hours: mold risk (EPA)',c:'High'};
   return {t:'Dry within 24-48 hours (EPA)',c:'Medium'};
 }
 function renderLog(){
